@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="AnalyzeText">
+    <Position X="7.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAGABiBgAgAAAgCAAKEABAAgAAFQACAAAAAABGAAAA=</HashCode>
+      <FileName>AnalyzeText.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CompareResults">
+    <Position X="3.75" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AGAAAQBAQAAAAAAAAAAAEBACAAABIAgAAQACAAEAAIA=</HashCode>
+      <FileName>CompareResults.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Settings">
+    <Position X="11.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEQQAAQAQYDACAQAAAAAAAECAAAQgAAIIAAAAAA=</HashCode>
+      <FileName>Settings.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AnalyzeTextFile">
+    <Position X="5.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAAABAQAAAAAgAABAAAAACBBAAAAggAAAAIBQABAA=</HashCode>
+      <FileName>AnalyzeTextFile.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FileOperations">
+    <Position X="5.75" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAQBAAAAAABAAAAAAAAAAAAAgAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>FileOperations.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AnalysisResult">
+    <Position X="9.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EEAAAFkAgAMAAACBAAkAAAACAAABAAkCAAAAACgwFQA=</HashCode>
+      <FileName>AnalysisResult.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
